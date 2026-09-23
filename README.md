@@ -1,1 +1,1 @@
-Name is Serge (pronounced /sɛrdʒ/) 👽
+Name is Serge (pronounced /sɛrdʒ/)
